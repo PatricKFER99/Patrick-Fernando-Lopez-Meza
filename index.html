@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cafetería Aroma & Código</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header id="inicio">
+        <div class="logo">
+            <i class="fas fa-coffee"></i> Aroma & Código
+        </div>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#menu">Menú</a>
+            <a href="#faq">Preguntas</a>
+            <a href="#contacto">Contacto</a>
+            <button id="btn-tema" class="btn-tema">🌙</button>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>El mejor café para programar</h1>
+            <p>Disfruta de granos selectos mientras escribes tu código.</p>
+            <a href="#menu" class="btn-principal">Ver Menú</a>
+        </div>
+    </section>
+
+    <section id="menu" class="seccion-contenido">
+        <h2>Nuestro Menú Premium</h2>
+        <p>¡Llega caliente y rico a tu mesa!</p>
+        
+        <div class="contenedor-tarjetas">
+            
+            <div class="card">
+                <img src="imagenes/cafe1.jpg" alt="Espresso" class="img-tarjeta">
+                <h3>Espresso Java</h3>
+                <p class="precio">S/ 23.00</p>
+                <p>Intenso y directo, como tu código backend.</p>
+                <div class="contador">
+                    <button onclick="cambiarCantidad('cant1', -1)">-</button>
+                    <span id="cant1">0</span>
+                    <button onclick="cambiarCantidad('cant1', 1)">+</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="imagenes/cafe2.jpg" alt="Cappuccino" class="img-tarjeta">
+                <h3>Cappuccino CSS</h3>
+                <p class="precio">S/ 25.00</p>
+                <p>Con mucha espuma y arte, para los amantes del diseño.</p>
+                <div class="contador">
+                    <button onclick="cambiarCantidad('cant2', -1)">-</button>
+                    <span id="cant2">0</span>
+                    <button onclick="cambiarCantidad('cant2', 1)">+</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="imagenes/cafe3.jpeg" alt="Latte" class="img-tarjeta">
+                <h3>Latte HTML</h3>
+                <p class="precio">S/ 27.00</p>
+                <p>La base sólida y estructura que necesitas.</p>
+                <div class="contador">
+                    <button onclick="cambiarCantidad('cant3', -1)">-</button>
+                    <span id="cant3">0</span>
+                    <button onclick="cambiarCantidad('cant3', 1)">+</button>
+                </div>
+            </div>
+
+        </div>
+
+        <div id="resumen-compra" class="resumen-compra">
+            <h3>Resumen del Pedido</h3>
+            <p>Subtotal: <strong>S/ <span id="subtotal">0.00</span></strong></p>
+            <p>Envío: <strong>S/ <span id="costo-envio">0.00</span></strong></p>
+            <p class="total-grande">TOTAL A PAGAR: S/ <span id="total-pagar">0.00</span></p>
+            <p id="mensaje-promo" class="promo"></p>
+        </div>
+
+    </section>
+
+    <section id="faq" class="seccion-contenido">
+        <h2>Preguntas Frecuentes</h2>
+        <div class="card" style="margin: 0 auto; max-width: 600px;">
+            <h3>¿Hacen envíos a todo Lima?</h3>
+            <p>Haz clic para ver la respuesta:</p>
+            <button id="btn-faq" class="btn-faq">Ver respuesta</button>
+            <p id="resp-faq" class="respuesta oculto">¡Sí! Llegamos a todos los distritos con nuestro servicio de delivery express.</p>
+        </div>
+    </section>
+
+    <section id="contacto" class="seccion-formulario">
+        <h2>Contáctanos</h2>
+        <form id="miFormulario">
+            <div class="campo">
+                <label>Nombre:</label>
+                <input type="text" id="nombre" placeholder="Tu nombre">
+            </div>
+            <div class="campo">
+                <label>Email:</label>
+                <input type="email" id="email" placeholder="tu@email.com">
+            </div>
+            <div class="campo">
+                <label>Mensaje:</label>
+                <textarea id="mensaje" placeholder="¿Qué café te gusta?"></textarea>
+            </div>
+            <button type="submit" class="btn-enviar">Enviar Mensaje</button>
+            <p id="mensaje-error" class="error"></p>
+        </form>
+    </section>
+
+    <footer>
+        <p>Desarrollado por: <strong>Lopez Meza Patrick Fernando</strong> &copy; Gestion Y Administración Web 2026</p>
+        <p>Estudiante de Computación e Informática - IESTP Arturo Sabroso Montoya</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
